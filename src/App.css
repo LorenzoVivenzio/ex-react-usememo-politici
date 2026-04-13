@@ -1,0 +1,32 @@
+.card{
+    width: 100%;
+    display: flex;
+    
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+}
+.politici-sezione{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.nav-search{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+img{
+   width: 200px;
+   border-radius: 5px;
+}
+strong{
+    color: red;
+}
+.p20{
+    padding: 20px;
+}
